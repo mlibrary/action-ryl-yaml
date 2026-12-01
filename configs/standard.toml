@@ -43,7 +43,7 @@ spaces = 2
 # serves as a nudge rather than an automatic CI failure.
 level = "warning"
 # 110 is roughly the width that doesn't make a mess when showing diffs in GitHub web
-# interface. You can (and should!) make lines shorted than 110, but setting this to
+# interface. You can (and should!) make lines shorter than 110, but setting this to
 # 80 makes too much noise to be useful in a linter.
 max = 110
 
