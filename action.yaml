@@ -57,22 +57,22 @@ runs:
     uses: jaxxstorm/action-install-gh-release@25e24d2d23ae098373794ef1d6faecb48ee52da8 # v3.0.0
     with:
       repo: owenlamont/ryl
-      tag: v0.27.0
-      digest: 8d494a2742d8f2d57a49bd7db38034650ca98200f08d0c733c4650cbf5ec026d
+      tag: v0.31.0
+      digest: 0f6e5cb32b8845d705c2da50daee3a635d4ca4229c647ca885dfb13239e92565
   - name: Install ryl (arm64)
     if: runner.arch == 'ARM64' && runner.os == 'Linux'
     uses: jaxxstorm/action-install-gh-release@25e24d2d23ae098373794ef1d6faecb48ee52da8 # v3.0.0
     with:
       repo: owenlamont/ryl
-      tag: v0.27.0
-      digest: 25fdbd300dde7944bcc9e858984246e503cbc5a66cc3b5bee9f926925d4581b1
+      tag: v0.31.0
+      digest: 60b46271bda6eb040bdaccf09932810d31cf057e305dd71e2a6c5f9122aa55f8
   - name: Install ryl (macOS)
     if: runner.os == 'macOS'
     uses: jaxxstorm/action-install-gh-release@25e24d2d23ae098373794ef1d6faecb48ee52da8 # v3.0.0
     with:
       repo: owenlamont/ryl
-      tag: v0.27.0
-      digest: a503a54647f72bb66eb48f2418b11f1d3baf4ef64bd83f80486feea9cf7f431b
+      tag: v0.31.0
+      digest: 1462da2d9eab8ed00b95dcc414c2dea8548e6848946c1e3357ec420c2e89d45a
   - name: Lint yaml w/ ryl (repo supplied config)
     shell: bash
     if: ${{ inputs.config == 'repo' }}
