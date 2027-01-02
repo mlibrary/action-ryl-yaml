@@ -1,3 +1,8 @@
+# Deprecation Notice
+This repo is archived. Use [owenlamont/ryl-action](https://github.com/owenlamont/ryl-action) instead.
+
+---
+
 # action-ryl-yaml
 Lint yaml files with [owenlamont/ryl](https://github.com/owenlamont/ryl)
 
